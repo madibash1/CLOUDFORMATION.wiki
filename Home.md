@@ -1,0 +1,1 @@
+create a cloud formation script using yaml indentation. In that script create a vpc, a public subnet, internet gateway and an ec2 instance connected to an apache server. and it should display welcome to apache
